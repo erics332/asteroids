@@ -63,12 +63,11 @@ def main():
              for s in shots:
                 if a.collides_with(s):
                     log_event("asteroid_shot")
-                    a.kill()
+                    a.split()
                     s.kill()
-                    print("Game over!")
-                    sys.exit()
+                    #print("Game over!")
+                    #sys.exit()
 
-                    # how to use kill() correctly    
                     # what happens if you kill an asteroid with the first shot you check. what happends to the loop?
                     # actually kill removes it from the groups, but it still exists? ( so it doesn't get updated / drawn in subsequent frames?)
 
